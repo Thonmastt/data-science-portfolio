@@ -1,0 +1,12 @@
+Upload these paths to the repository root, preserving folders.
+Do not upload the outer folder or a ZIP archive.
+
+.gitignore
+README.md
+_config.yml
+images/laptop_cpu.png
+images/laptop_ram.png
+images/macao_markets.png
+images/macao_recovery.png
+index.md
+UPLOAD_LIST.txt
